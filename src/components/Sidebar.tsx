@@ -1,4 +1,4 @@
-import { Upload, FileText, User, Menu } from 'lucide-react'
+import { FileText, Database, User, Menu } from 'lucide-react'
 
 type MenuItem = 'upload' | 'fill'
 
@@ -11,13 +11,13 @@ function Sidebar({ activeMenu, onMenuChange }: SidebarProps) {
   const menuItems = [
     {
       id: 'upload' as MenuItem,
-      label: '上传文件',
-      icon: Upload,
+      label: '智能填表',
+      icon: FileText,
     },
     {
       id: 'fill' as MenuItem,
-      label: '智能填表',
-      icon: FileText,
+      label: '数据管理',
+      icon: Database,
     },
   ]
 
